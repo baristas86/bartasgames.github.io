@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <title>Dronsavar</title>
-<meta name="claude:search" content="Bartas Games'in mobil hava savunma oyunu Dronsavar'ın Türkçe tanıtım sitesi. Gün batımı renklerinde çizilmiş açılış sahnesinde ziyaretçi tareti çevirip dron vurabilir; altında fragman, oyun içi görüntüler, dron türleri, geliştirmeler ve oyun bilgileri var. Oyun açılış sayfası, landing page, arcade shooter.">
-<meta name="description" content="Dronsavar, Bartas Games'in geliştirdiği mobil hava savunma oyunu. Dronları vur, üssünü koru.">
+<meta name="claude:search" content="English website for Dronsavar, a mobile air defense game by Bartas Games. Visitors can turn a turret and shoot drones in the illustrated sunset scene, then see the trailer, screenshots, drone types, upgrades and game facts. Game landing page, arcade shooter.">
+<meta name="description" content="Dronsavar is a mobile air defense game by Bartas Games. Shoot down the drones, protect your base.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="icon" href="ikon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap">
@@ -54,7 +54,7 @@ h1{font-weight:900;font-size:clamp(50px,8vw,92px);line-height:1;letter-spacing:-
 .four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:clamp(28px,4vw,52px)}
 .four svg{width:100%;height:auto;display:block;margin-bottom:12px}
 .four article{display:flex;flex-direction:column}.four p{margin-top:8px;flex:1}
-.stat{display:grid;grid-template-columns:2.6em 1fr 2.4em;gap:10px;align-items:center;margin-top:10px;font-size:15px}
+.stat{display:grid;grid-template-columns:3.2em 1fr 2.4em;gap:10px;align-items:center;margin-top:10px;font-size:15px}
 .stat b{text-align:end;font-variant-numeric:tabular-nums}
 .bar{height:10px;background:#ffffff26;border-radius:5px;overflow:hidden}.bar i{display:block;height:100%;border-radius:5px}
 .info{align-self:end}
@@ -116,7 +116,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:20p
 <section class="hero" id="ust">
   <header>
     <a href="#ust"><b>Bartas Games</b></a>
-    <nav aria-label="Bölümler"><a href="#fragman">Fragman</a><a href="#dronlar">Dronlar</a><a href="#bolumler">Bölümler</a><a href="en.html" lang="en" hreflang="en" aria-label="English version">EN</a></nav>
+    <nav aria-label="Sections"><a href="#fragman">Trailer</a><a href="#dronlar">Drones</a><a href="#bolumler">Levels</a><a href="tr.html" lang="tr" hreflang="tr" aria-label="Türkçe sürüm">TR</a></nav>
   </header>
   <svg viewBox="0 0 1400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <defs><radialGradient id="gunes"><stop offset="0" stop-color="#ffe3a3"/><stop offset=".45" stop-color="#fdbb6c" stop-opacity=".75"/><stop offset="1" stop-color="#f58a4b" stop-opacity="0"/></radialGradient></defs>
@@ -127,72 +127,72 @@ footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:20p
     <path fill="#8d5150" d="M210 610 420 680 300 668ZM620 625 850 690 700 676ZM1080 620 1240 670 1140 662Z"/>
     <path fill="#4a2e30" d="M0 740 260 705 560 738 900 712 1180 735 1400 708V800H0Z"/>
   </svg>
-  <canvas id="sahne" tabindex="0" role="img" aria-label="Küçük oyun: tıkla ya da dokun, taret dronlara ateş etsin. Klavyede ok tuşlarıyla nişan al, boşlukla ateş et."></canvas>
+  <canvas id="sahne" tabindex="0" role="img" aria-label="Mini game: click or tap to make the turret fire at the drones. On a keyboard, aim with the arrow keys and fire with space."></canvas>
   <div class="intro" id="giris">
     <h1>Dronsavar</h1>
-    <p class="tag">Dronları vur, üssünü koru.</p>
-    <p>Tek taret, 30 dron. Parmağını gökyüzünde gezdir, nişangâhı üstlerine getir ve üsse ulaşmadan hepsini düşür.</p>
-    <div class="btns" id="magaza"><span class="yakinda">Yakında yayında!</span><a class="btn" href="#fragman">Fragmanı izle</a></div>
+    <p class="tag">Shoot down the drones, protect your base!</p>
+    <p>One turret, 30 drones. Slide your finger across the sky, put the crosshair on them and bring them all down before they reach your base.</p>
+    <div class="btns" id="magaza"><span class="yakinda">Coming soon!</span><a class="btn" href="#fragman">Watch the trailer</a></div>
   </div>
-  <p id="hud" aria-live="polite">Dronları vurmak için gökyüzüne bas</p>
+  <p id="hud" aria-live="polite">Press the sky to shoot the drones</p>
 </section>
 
 <section class="band" id="fragman">
   <div class="film">
-    <div><video controls playsinline preload="metadata" poster="afis.jpg" src="fragman.mp4" aria-label="Dronsavar fragmanı, 10 saniye"></video><p class="yakinda">Yakında yayında!</p></div>
+    <div><video controls playsinline preload="metadata" poster="afis.jpg" src="fragman.mp4" aria-label="Dronsavar trailer, 10 seconds"></video><p class="yakinda">Coming soon!</p></div>
     <div>
-      <h2>Beş dalga, iki can barı</h2>
+      <h2>Five waves, two health bars</h2>
       <ul class="steps">
-        <li><b>Parmağın nişangâh</b>Dokunduğun yere nişan alınır. Parmağın ekranda kaldıkça top ateş eder.</li>
-        <li><b>İkisini de ayakta tut</b>Hem üssün hem savunman hasar alır. Biri sıfırlanırsa bölüm biter.</li>
-        <li><b>Üssü çizdirme</b>Üs hiç hasar almazsa üç yıldızla “Perfect” ve ek puan kazanırsın.</li>
+        <li><b>Your finger is the crosshair</b>The turret aims where you touch. The cannon keeps firing for as long as you hold.</li>
+        <li><b>Keep both standing</b>Your base and your turret both take damage. If either runs out of health, the level is over.</li>
+        <li><b>Not a scratch</b>If your base takes no damage, you earn three stars, a “Perfect” and bonus points.</li>
       </ul>
     </div>
   </div>
 </section>
 
 <section class="band dron" id="dronlar">
-  <h2>Her dron başka bir şeyin peşinde</h2>
-  <p class="lead">İlk bölümde yalnızca Scout gelir. Dördüncü bölümden itibaren hepsi aynı gökyüzünde.</p>
+  <h2>Every drone is after something different</h2>
+  <p class="lead">Only Scouts show up in the first level. From level four on, they all share the sky.</p>
   <div class="four" id="liste"></div>
 </section>
 
 <section class="band yer" id="bolumler">
-  <h2>Çöl, orman, şehir. Sonra hava bozar.</h2>
-  <p class="lead">Her bölümde yer değişir, her üç bölümde gökyüzü. 13. bölümde tur baştan başlar ama dronlar güçlenmeye devam eder.</p>
+  <h2>Desert, forest, city. Then the weather turns.</h2>
+  <p class="lead">The place changes every level, the sky every three. At level 13 the cycle starts over, but the drones keep getting tougher.</p>
   <div class="three" id="yerler"></div>
-  <p class="note">Görüntüler geliştirme sürümünden alındı, arayüz değişmiş olabilir.</p>
+  <p class="note">Screenshots are from a development build, so the interface may have changed.</p>
 </section>
 
 <section class="band guc" id="gelistirme">
   <div class="two">
     <div>
-      <h2>Tareti kendine göre güçlendir</h2>
+      <h2>Upgrade the turret your way</h2>
       <div class="arms">
-        <div><h3>Hava savunma topu</h3><p>Saniyede 11 atış. Kontrol tamamen sende.</p></div>
-        <div><h3>Otomatik füzeler</h3><p>Bölüm başına üç tane. Saldırı yoğunlaşınca en tehlikeli drona kendiliğinden gider ve çevresine de hasar verir.</p></div>
-        <div><h3>Hediye kutusu</h3><p>Her beşinci bölüm zordur. Kazanırsan kutudan 1.000 altın ve 10 elmas çıkar.</p></div>
+        <div><h3>Air defense cannon</h3><p>11 shots per second, aimed entirely by you.</p></div>
+        <div><h3>Auto missiles</h3><p>Three per level. When the attack gets heavy, they launch on their own at the most dangerous drone and damage everything around it.</p></div>
+        <div><h3>Supply drop</h3><p>Every fifth level is hard. Win it and the crate holds 1,000 coins and 10 gems.</p></div>
       </div>
     </div>
     <div>
       <dl class="up" id="up"></dl>
-      <p class="note">Her geliştirme 10 seviye. Rakamlar son seviyedeki etkiyi gösterir.</p>
+      <p class="note">Each upgrade has 10 levels. The numbers show the effect at the last one.</p>
     </div>
   </div>
 </section>
 
 <section class="band son" id="kunye">
   <div class="two">
-    <img src="ikon.png" alt="Dronsavar uygulama ikonu: gün batımında bir taret, nişangâhta bir dron" width="300" height="300">
+    <img src="ikon.png" alt="Dronsavar app icon: a turret at sunset with a drone in its crosshair" width="300" height="300">
     <div>
-      <p class="yakinda">Yakında yayında!</p><h2>Android ve iOS için geliştiriliyor</h2>
+      <p class="yakinda">Coming soon!</p><h2>In development for Android and iOS</h2>
       <dl class="facts">
-        <div><dt>Ekran</dt><dd>Dikey, tek elle oynanır</dd></div>
-        <div><dt>Oyun dili</dt><dd>İngilizce</dd></div>
-        <div><dt>Sıralama</dt><dd>En yüksek skorun diğer oyuncularınkiyle aynı tabloda</dd></div>
-        <div><dt>Kayıt</dt><dd>Misafir başlarsın, hesabını bağlarsan ilerlemen yeni cihaza taşınır</dd></div>
-        <div><dt>Satın alma</dt><dd>İsteğe bağlı altın, elmas ve reklam kaldırma</dd></div>
-        <div><dt>Reklam</dt><dd>Bölüm aralarında reklam ve ödülü ikiye katlayan isteğe bağlı reklamlar</dd></div>
+        <div><dt>Screen</dt><dd>Portrait, played with one hand</dd></div>
+        <div><dt>Game language</dt><dd>English</dd></div>
+        <div><dt>Leaderboard</dt><dd>Your best score, ranked alongside other players</dd></div>
+        <div><dt>Saved progress</dt><dd>Start as a guest, link your account to carry your progress to a new device</dd></div>
+        <div><dt>Purchases</dt><dd>Optional coins, gems and ad removal</dd></div>
+        <div><dt>Ads</dt><dd>Ads between levels, plus optional ones that double your reward</dd></div>
       </dl>
     </div>
   </div>
@@ -200,12 +200,12 @@ footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:20p
 
 <footer>
   <p>© 2026 Bartas Games</p>
-  <div><a href="#dronlar">Dronlar</a><a href="#gelistirme">Geliştirmeler</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a><a href="#ust">Başa dön</a></div>
+  <div><a href="#dronlar">Drones</a><a href="#gelistirme">Upgrades</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#ust">Back to top</a></div>
 </footer>
 
 <script>
 {
-// Mağaza sayfaları açılınca adresleri buraya yaz: düğmeler görünür, "Yakında yayında!" yazıları kalkar.
+// Mağaza sayfaları açılınca adresleri buraya yaz: düğmeler görünür, "Coming soon!" yazıları kalkar.
 const MAGAZA={'Google Play':'','App Store':''};
 
 const $=i=>document.getElementById(i);
@@ -226,19 +226,19 @@ const cizim={
  heavy:svg(kol('26 50','174 50')+kol('62 34','138 34')+`<path fill="#a58bc4" d="M70 38 84 16h34l14 22Z"/><path fill="#7a5f9c" d="M46 38h108l-16 48H62Z"/><path fill="#55406f" d="M112 38h42l-16 48h-34Z"/><rect x="74" y="84" width="52" height="18" rx="4" fill="#2b3036"/><path d="M84 102v8M100 102v8M116 102v8" stroke="#15171a" stroke-width="10"/>`+pal(62,16,28)+pal(138,16,28)+pal(26,36,26)+pal(174,36,26)+goz(98,64,13))
 };
 const dron=[
- ['scout','Scout','1. bölümden itibaren','Zikzak çizerek doğruca üssüne sızar. Tek mermi yetmez ama çok dayanmaz.',18,13,'#2fc4b2'],
- ['kamikaze','Kamikaze','2. bölümden itibaren','Yaklaşınca yanıp söner ve dalışa geçer. Hedefi üs de olabilir, sen de.',22,10,'#ff4a55'],
- ['assault','Assault','3. bölümden itibaren','Üsle ilgilenmez. Mesafesini korur ve doğrudan tarete ateş eder.',36,9,'#ff7a4d'],
- ['heavy','Heavy','4. bölümden itibaren','Yavaş ama zırhlı. Üssü bombalar, vuruldukça küçük dronlar bırakır.',320,4,'#a58bc4']];
+ ['scout','Scout','From level 1','Weaves its way straight to your base. One shell won’t do it, but it can’t take many.',18,13,'#2fc4b2'],
+ ['kamikaze','Kamikaze','From level 2','Flashes as it gets close, then dives. It may be after your base, or after you.',22,10,'#ff4a55'],
+ ['assault','Assault','From level 3','Doesn’t care about the base. Keeps its distance and shoots straight at your turret.',36,9,'#ff7a4d'],
+ ['heavy','Heavy','From level 4','Slow but armored. Bombs your base and releases smaller drones as it takes hits.',320,4,'#a58bc4']];
 $('liste').innerHTML=dron.map(([k,ad,ilk,m,can,hiz,r])=>`<article>${cizim[k]}<h3>${ad}</h3><span style="color:var(--sari)">${ilk}</span><p>${m}</p>
-<div class="stat"><span>Can</span><span class="bar"><i style="width:${can/3.2}%;background:${r}"></i></span><b>${can}</b></div>
-<div class="stat"><span>Hız</span><span class="bar"><i style="width:${hiz/.13}%;background:${r}"></i></span><b>${hiz}</b></div></article>`).join('');
+<div class="stat"><span>HP</span><span class="bar"><i style="width:${can/3.2}%;background:${r}"></i></span><b>${can}</b></div>
+<div class="stat"><span>Speed</span><span class="bar"><i style="width:${hiz/.13}%;background:${r}"></i></span><b>${hiz}</b></div></article>`).join('');
 
-const gok={Gündüz:'#8fc3ea,#e8f1d8','Gün batımı':'#5b3a68,#f98a4b',Gece:'#0d1440,#34406f','Kum fırtınası':'#c98d4a,#e6bd7e',Yağmur:'#46586a,#8496a1',Kar:'#9fb0c4,#f4f7fa'};
-$('yerler').innerHTML=[['Çöl','col','Kum fırtınası',1],['Orman','orman','Yağmur',2],['Şehir','sehir','Kar',3]].map(([ad,f,hava,n])=>
-`<article><img src="${f}.jpg" width="412" height="732" loading="lazy" alt="Dronsavar oyun içi görüntüsü, ${ad.toLocaleLowerCase('tr')} bölümü"><h3>${ad}</h3><ul>${['Gündüz','Gün batımı','Gece',hava].map((g,i)=>{const b=n+i*3;return`<li><i style="background:linear-gradient(${gok[g]})"></i><span><b>${g}</b>Bölüm ${b}${b%5?'':' <em>zor</em>'}</span></li>`}).join('')}</ul></article>`).join('');
+const gok={Day:'#8fc3ea,#e8f1d8',Sunset:'#5b3a68,#f98a4b',Night:'#0d1440,#34406f',Sandstorm:'#c98d4a,#e6bd7e',Rain:'#46586a,#8496a1',Snow:'#9fb0c4,#f4f7fa'};
+$('yerler').innerHTML=[['Desert','col','Sandstorm',1],['Forest','orman','Rain',2],['City','sehir','Snow',3]].map(([ad,f,hava,n])=>
+`<article><img src="${f}.jpg" width="412" height="732" loading="lazy" alt="Dronsavar gameplay screenshot, ${ad.toLowerCase()} level"><h3>${ad}</h3><ul>${['Day','Sunset','Night',hava].map((g,i)=>{const b=n+i*3;return`<li><i style="background:linear-gradient(${gok[g]})"></i><span><b>${g}</b>Level ${b}${b%5?'':' <em>hard</em>'}</span></li>`}).join('')}</ul></article>`).join('');
 
-$('up').innerHTML=[['Top hasarı','+%120'],['Top atış hızı','+%80'],['Füze hasarı','+%150'],['Füze dolum hızı','+%70'],['Zırhın engellediği hasar','%50'],['Üs canı','+%100']].map(([a,v])=>
+$('up').innerHTML=[['Cannon damage','+120%'],['Cannon fire rate','+80%'],['Missile damage','+150%'],['Missile reload speed','+70%'],['Damage blocked by armor','50%'],['Base health','+100%']].map(([a,v])=>
 `<div><dt>${a}</dt><dd>${v}</dd><span class="cells" aria-hidden="true">${Array.from({length:10},(_,n)=>`<i style="--n:${n+1}"></i>`).join('')}</span></div>`).join('');
 
 let y='';for(let i=0;i<70;i++)y+=`<circle cx="${(i*197.3)%1400}" cy="${(i*83.7)%330}" r="${i%4?1.1:1.9}" opacity="${.35+(i%5)*.13}"/>`;$('yildiz').innerHTML=y;
@@ -271,7 +271,7 @@ const adim=dt=>{
  for(let i=M.length;i--;){const m=M[i];m.t+=dt;let bit=m.t>1.2;
   for(let q=0;q<3&&!bit;q++){m.x+=Math.cos(m.a)*1500*dt/3;m.y+=Math.sin(m.a)*1500*dt/3;
    for(let j=D.length;j--;){const d=D[j];if(Math.hypot((d.x-m.x)*.8,d.y-m.y)<d.g*.42){bit=true;d.can-=9;d.vf=.06;patla(m.x,m.y,3,.5);
-    if(d.can<=0){patla(d.x,d.y,34,d.b);D.splice(j,1);vur=vur>=30?1:vur+1;hud.textContent=vur===30?'30 dron düştü, üs güvende!':`Vurulan dron: ${vur} / 30`;setTimeout(()=>{if(D.length<3)dogur(az)},700)}
+    if(d.can<=0){patla(d.x,d.y,34,d.b);D.splice(j,1);vur=vur>=30?1:vur+1;hud.textContent=vur===30?'30 drones down, the base is safe!':`Drones shot down: ${vur} / 30`;setTimeout(()=>{if(D.length<3)dogur(az)},700)}
     break}}}
   if(bit)M.splice(i,1)}
  for(let i=P.length;i--;){const p=P[i];p.t+=dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=260*dt;if(p.t>p.o)P.splice(i,1)}
