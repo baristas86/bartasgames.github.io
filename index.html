@@ -30,6 +30,7 @@ header{position:absolute;z-index:2;inset:0 0 auto;display:flex;justify-content:s
 header a{pointer-events:auto;text-decoration:none;font-weight:500;display:inline-flex;align-items:center;min-height:44px}
 header a:hover,footer a:hover{text-decoration:underline;text-underline-offset:5px}
 header b{font-weight:700}
+.marka{gap:10px}.marka img{width:55px;height:44px;border-radius:8px}
 nav{display:flex;gap:clamp(14px,2.4vw,32px)}
 .intro{position:absolute;z-index:1;top:clamp(84px,15vh,150px);left:max(5vw,16px,calc((100% - 1240px)/2));width:min(500px,90vw);pointer-events:none}
 h1{font-weight:900;font-size:clamp(50px,8vw,92px);line-height:1;letter-spacing:-.01em;color:#fff;-webkit-text-stroke:.14em #2b1518;paint-order:stroke fill;margin-left:-.02em}
@@ -89,8 +90,10 @@ h1{font-weight:900;font-size:clamp(50px,8vw,92px);line-height:1;letter-spacing:-
 .son img{width:100%;height:auto;border-radius:22%}
 .facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 36px;margin-top:26px}
 .facts dt{font-weight:700;color:var(--sari)}
-footer{background:#2b1a1c;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;align-items:center;padding:24px max(5vw,16px,calc((100% - 1240px)/2))}
-footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:20px}
+footer{background:#101c28;display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding:28px max(5vw,16px) 24px}
+footer div{display:flex;flex-wrap:wrap;justify-content:center;gap:0 26px}
+.logo{--m:transparent,#000 6%,#000 94%,transparent;width:min(300px,76vw);height:auto;-webkit-mask-image:linear-gradient(90deg,var(--m)),linear-gradient(var(--m));-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,var(--m)),linear-gradient(var(--m));mask-composite:intersect}
+footer a{display:inline-flex;align-items:center;min-height:44px}
 
 @media(max-width:900px){
  .film,.two{grid-template-columns:minmax(0,1fr)}
@@ -106,7 +109,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:20p
  .three li{padding:7px 0}
  .facts{grid-template-columns:minmax(0,1fr)}
  .four{gap:34px 20px}
- #hud{right:16px;text-align:center}header b{font-size:15px}nav{font-size:15px}nav a[href="#bolumler"]{display:none}
+ #hud{right:16px;text-align:center}.marka img{width:45px;height:36px}.marka{gap:8px}header b{font-size:15px}nav{font-size:15px}nav a[href="#bolumler"]{display:none}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -115,7 +118,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:20p
 
 <section class="hero" id="ust">
   <header>
-    <a href="#ust"><b>Bartas Games</b></a>
+    <a class="marka" href="#ust"><img src="amblem.jpg" width="250" height="200" alt=""><b>Bartas Games</b></a>
     <nav aria-label="Sections"><a href="#fragman">Trailer</a><a href="#dronlar">Drones</a><a href="#bolumler">Levels</a><a href="tr.html" lang="tr" hreflang="tr" aria-label="Türkçe sürüm">TR</a></nav>
   </header>
   <svg viewBox="0 0 1400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -199,6 +202,7 @@ footer a{display:inline-flex;align-items:center;min-height:44px;margin-right:20p
 </section>
 
 <footer>
+  <img class="logo" src="logo.jpg" width="700" height="700" loading="lazy" alt="Bartas Games logo">
   <p>© 2026 Bartas Games</p>
   <div><a href="#dronlar">Drones</a><a href="#gelistirme">Upgrades</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="#ust">Back to top</a></div>
 </footer>
